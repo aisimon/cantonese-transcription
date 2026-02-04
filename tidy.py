@@ -20,8 +20,10 @@ def main():
 
     # Prepare logic
     base_prompt = (
-        "You are a professional editor. Convert this spoken Cantonese transcript "
-        "into Standard Written Chinese using Traditional characters."
+        "You are a professional editor. Convert this spoken Cantonese transcript convert from whispernet"
+        "into text output using Traditional characters, and insert reasonble punctuation marks. "
+        "Break the text into paragraphs and sentences where appropriate. "
+        "Do not add any additional information or comments."
     )
     
     if args.markdown:
