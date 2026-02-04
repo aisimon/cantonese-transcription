@@ -33,7 +33,18 @@ Run the script with the path to your audio or video file:
 - Default language: `zh` (Cantonese/Mandarin).
 
 ### 2. Tidy Up (Traditional Chinese)
-Use Ollama to convert the spoken Cantonese transcript into Standard Written Chinese using Traditional characters:
+You can use the provided `tidy.py` script to convert the spoken Cantonese transcript into Standard Written Chinese using Traditional characters via Ollama.
+
+**Default (Simple Conversion):**
 ```bash
-cat path/to/transcript.txt | ollama run qwen2.5:14b "You are a professional editor. Convert this spoken Cantonese transcript into Standard Written Chinese using Traditional characters."
+python3 tidy.py path/to/transcript.txt
 ```
+- Converts spoken Cantonese to Standard Written Chinese.
+- Saves to current directory as `filename_tidy.txt`.
+
+**Organized Markdown (-md):**
+```bash
+python3 tidy.py -md path/to/transcript.txt
+```
+- Converts spoken Cantonese to Standard Written Chinese **and** organizes it logically with Markdown (headings, lists, etc.).
+- Saves to current directory as `filename_organized.md`.
