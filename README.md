@@ -23,7 +23,7 @@ A tool to transcribe audio files (including `.webm` video/audio) using MLX Whisp
 
 ## Usage
 
-### 1. Transcribe
+### 1. Transcribe - transcribe.py
 Run the script with the path to your audio or video file:
 ```bash
 ./whisper_env/bin/python transcribe.py path/to/your/audio_or_video.webm
@@ -32,7 +32,7 @@ Run the script with the path to your audio or video file:
 - Default model: `mlx-community/whisper-large-v3-turbo`.
 - Default language: `zh` (Cantonese/Mandarin).
 
-### 2. Tidy Up (Traditional Chinese)
+### 2. Tidy Up - tidy.py
 You can use the provided `tidy.py` script to convert the spoken Cantonese transcript into Standard Written Chinese using Traditional characters via Ollama.
 
 **Default (Simple Conversion):**
